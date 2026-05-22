@@ -1,0 +1,132 @@
+/* GENERAL PAGE STYLE */
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #0b0f14;
+    color: white;
+  }
+  
+  /* HEADER */
+  h1 {
+    padding: 20px;
+    background-color: #0b0f14;
+    border-bottom: 2px solid #ff0000;
+  }
+  
+  /* NAVIGATION BAR */
+  nav {
+    background-color: #111;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  nav a {
+    color: #ff0000;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    color: white;
+  }
+  
+  /* HERO SECTION (top banner) */
+  .hero {
+    padding: 60px;
+    text-align: center;
+    background: linear-gradient(to right, #0b0f14, #111);
+  }
+  
+  .hero h2 {
+    font-size: 40px;
+    color: #ff0000;
+  }
+  
+  /* CATEGORY BOXES */
+  .categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px;
+  }
+  
+  .category {
+    background-color: #111;
+    border: 1px solid #ff0000;
+    margin: 10px;
+    padding: 20px;
+    width: 180px;
+  }
+  
+  /* GAME CARDS */
+  .game {
+    background-color: #111;
+    border: 1px solid #ff0000;
+    margin: 15px auto;
+    padding: 15px;
+    width: 250px;
+    border-radius: 10px;
+  }
+  
+  /* GAME TITLE */
+  .game h3 {
+    color: #ff0000;
+  }
+  
+  /* BUTTONS */
+  button {
+    background-color: #ff0000;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  button:hover {
+    background-color: white;
+  }
+  
+  /* SECTION TITLES */
+  h2, h3 {
+    text-align: center;
+  }
+  
+  /* FOOTER */
+  footer {
+    background-color: #111;
+    padding: 20px;
+    margin-top: 40px;
+    text-align: center;
+    border-top: 1px solid #1aff00;
+  }
+
+  /* CART BOX */
+#cart {
+    position: fixed;
+    right: 10px;
+    top: 100px;
+    background-color: #020617;
+    padding: 15px;
+    width: 200px;
+    border: 1px solid #1aff00;
+  }
+  
+  #cart h2 {
+    margin-top: 0;
+  }
+  
+  /* CART ITEMS */
+  #cart-items li {
+    font-size: 14px;
+    margin: 5px 0;
+  }
+  
+  #cart-items button {
+    margin-left: 10px;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }

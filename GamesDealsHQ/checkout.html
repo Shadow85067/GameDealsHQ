@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GamesDealsHQ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <h1>🎮 GamesDealsHQ</h1>
+  <div id="cart">
+    <h2>🛒 Cart</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: £<span id="total">0</span></p>
+  </div>
+  
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="shop.html">Shop</a>
+    <a href="deals.html">Deals</a>
+    <a href="preorders.html">Pre-Orders</a>
+    <a href="account.html">Account</a>
+    <a href="checkout.html">Checkout</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <h1>🧾 Checkout</h1>
+
+  <h2>Your Items</h2>
+  <ul id="checkout-items"></ul>
+
+  <p>Total: £<span id="checkout-total">0</span></p>
+
+  <h2>Payment</h2>
+
+  <input type="text" placeholder="Card Number"><br><br>
+  <input type="text" placeholder="Name on Card"><br><br>
+  <input type="text" placeholder="Expiry Date"><br><br>
+
+  <button onclick="payNow()">Pay Now</button>
+
+  <script src="script.js"></script>
+
+  <script>
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let total = 0;
+
+    let list = document.getElementById("checkout-items");
+
+    for (let i = 0; i < cart.length; i++) {
+      let item = document.createElement("li");
+      item.textContent = cart[i].name + " - £" + cart[i].price;
+      list.appendChild(item);
+      total += cart[i].price;
+    }
+
+    document.getElementById("checkout-total").textContent = total;
+
+    function payNow() {
+      alert("Payment Successful! 🎉");
+      localStorage.removeItem("cart"); // clear cart
+      window.location.href = "index.html"; // go back home
+    }
+  </script>
+
+</body>
+</html>

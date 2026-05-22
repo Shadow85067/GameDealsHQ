@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GamesDealsHQ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <h1>🎮 GamesDealsHQ</h1>
+  <div id="cart">
+    <h2>🛒 Cart</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: £<span id="total">0</span></p>
+  </div>
+  
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="shop.html">Shop</a>
+    <a href="deals.html">Deals</a>
+    <a href="preorders.html">Pre-Orders</a>
+    <a href="account.html">Account</a>
+    <a href="checkout.html">Checkout</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <style>
+
+    body {
+      background-color: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    h1 {
+      margin-top: 30px;
+      font-size: 40px;
+    }
+
+    nav {
+      margin: 20px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 18px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      width: 400px;
+      margin: 40px auto;
+      padding: 30px;
+      border: 1px solid white;
+      border-radius: 20px;
+      background-color: #111;
+    }
+
+    .contact-box h2 {
+      margin-bottom: 20px;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 10px;
+      border: 1px solid white;
+      background-color: black;
+      color: white;
+      font-size: 15px;
+      box-sizing: border-box;
+    }
+
+    textarea {
+      height: 120px;
+      resize: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: white;
+      color: black;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #dcdcdc;
+    }
+
+    .contact-info {
+      margin-top: 20px;
+      font-size: 15px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <h1>🎮 GamesDealsHQ</h1>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="deals.html">Deals</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="contact-box">
+
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Your Email" required>
+
+      <textarea placeholder="Ask us anything about games, deals or pre-orders..." required></textarea>
+
+      <button type="submit">Submit</button>
+
+    </form>
+
+    <div class="contact-info">
+      <p>Email: support@gamedealshq.com</p>
+      <p>Phone: 07640 668670</p>
+    </div>
+
+  </div>
+
+  <script>
+
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+      event.preventDefault();
+
+      alert("✅ Your form has been submitted successfully!");
+
+      this.reset();
+
+    });
+
+  </script>
+
+</body>
+</html>
